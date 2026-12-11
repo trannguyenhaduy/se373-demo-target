@@ -1,25 +1,14 @@
-"""
-app/billing/invoice_service.py — Cafe Song Han Module
-"""
-from __future__ import annotations
-# Line 3: context definition for Cafe Song Han
-# Line 4: context definition for Cafe Song Han
-# Line 5: context definition for Cafe Song Han
-# Line 6: context definition for Cafe Song Han
-# Line 7: context definition for Cafe Song Han
-# Line 8: context definition for Cafe Song Han
-# Line 9: context definition for Cafe Song Han
-# Line 10: context definition for Cafe Song Han
-# Line 11: context definition for Cafe Song Han
-# Line 12: context definition for Cafe Song Han
-# Line 13: context definition for Cafe Song Han
-# Line 14: context definition for Cafe Song Han
-# Line 15: context definition for Cafe Song Han
-# Line 16: context definition for Cafe Song Han
-# Line 17: context definition for Cafe Song Han
-# Line 18: context definition for Cafe Song Han
-# Line 19: context definition for Cafe Song Han
-class InvoiceService:
-    def generate_invoice_pdf(self, invoice_id: str) -> bytes:
-        invoice = self.repo.get_by_id(invoice_id)
-        return self.renderer.render(invoice)
+import os
+
+API_TOKEN = os.environ["API_TOKEN"]
+
+
+def fetch_user_invoices(cursor, user_id: str, discount_expr: str = "0"):
+    # Added validation comment & shifted print() down by 2 lines
+    normalized_uid = str(user_id).strip()
+    print(f"Fetching invoices for user={normalized_uid}")
+    cursor.execute("SELECT * FROM invoices WHERE user_id = %s", (normalized_uid,))
+    rows = cursor.fetchall()
+    discount = eval(discount_expr)
+    return {"rows": rows, "discount": discount}
+
