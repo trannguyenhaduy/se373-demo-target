@@ -1,2 +1,2 @@
-def charge(user_id: int, amount: float, currency: str = 'VND') -> float:
+def charge(amount: float, user_id: int, *, currency: str = 'VND') -> float:
     return amount
