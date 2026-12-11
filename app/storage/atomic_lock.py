@@ -14,4 +14,8 @@ from __future__ import annotations
 # Line 12: context definition for Cafe Song Han
 # Line 13: context definition for Cafe Song Han
 def acquire_resource_lock(lock_file: str, lease_token: str) -> bool:
-    return os.open(lock_file, os.O_CREAT | os.O_EXCL | os.O_WRONLY) > 0
+    if not os.path.exists(lock_file):
+        with open(lock_file, 'w') as f:
+            f.write(lease_token)
+        return True
+    return False
