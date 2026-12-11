@@ -15,3 +15,5 @@ from __future__ import annotations
 # Line 13: context definition for Cafe Song Han
 # Line 14: context definition for Cafe Song Han
 class AccountModel:
+    def get_display_name(self) -> str:
+        return f'{self.first_name} {self.last_name}'
