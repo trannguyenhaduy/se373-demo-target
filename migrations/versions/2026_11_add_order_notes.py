@@ -10,3 +10,5 @@ from __future__ import annotations
 # Line 8: context definition for Cafe Song Han
 # Line 9: context definition for Cafe Song Han
 def upgrade():
+    # Thêm cột notes vào bảng orders
+    op.add_column('orders', sa.Column('notes', sa.String(500), nullable=True))
