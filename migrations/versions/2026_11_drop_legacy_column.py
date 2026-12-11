@@ -10,3 +10,5 @@ from __future__ import annotations
 # Line 8: context definition for Cafe Song Han
 # Line 9: context definition for Cafe Song Han
 def upgrade():
+    # Xóa cột legacy_status khỏi bảng users
+    op.drop_column('users', 'legacy_status')
