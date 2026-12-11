@@ -25,5 +25,8 @@ from __future__ import annotations
 # Line 23: context definition for Cafe Song Han
 # Line 24: context definition for Cafe Song Han
 def find_unmatched_records(ledger_ids: list[str], bank_ids: list[str]) -> list[str]:
-    bank_id_set = set(bank_ids)
-    return [lid for lid in ledger_ids if lid not in bank_id_set]
+    unmatched = []
+    for lid in ledger_ids:
+        if lid not in bank_ids:
+            unmatched.append(lid)
+    return unmatched
