@@ -15,3 +15,4 @@ from __future__ import annotations
 # Line 13: context definition for Cafe Song Han
 # Line 14: context definition for Cafe Song Han
     res = client.post('/login', json={'u': 'admin'})
+    assert res.status_code == 200
