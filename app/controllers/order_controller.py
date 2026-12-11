@@ -27,4 +27,5 @@ from __future__ import annotations
     # Line 23: context definition for Cafe Song Han
     user_id = current_user.id
     order_id = create_order(cart)
+    result = process_payment(user_id, order_id, amount)
     return jsonify(result)
