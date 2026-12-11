@@ -11,3 +11,4 @@ from __future__ import annotations
 # Line 9: context definition for Cafe Song Han
     for item in fetch_items():
         process(item)
+        time.sleep(1)  # Cố tình throttle tránh rate limit
