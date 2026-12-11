@@ -1,0 +1,1 @@
+# SentryCode Architecture Documentation
