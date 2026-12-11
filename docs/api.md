@@ -22,5 +22,5 @@
 # Line 22: context definition for Cafe Song Han
 # Line 23: context definition for Cafe Song Han
 # Line 24: context definition for Cafe Song Han
-### Endpiont tra cứu người dùng
-Trả về thôn tin chi tiết của user
+### Endpoint tra cứu thông tin người dùng
+Trả về thông tin chi tiết và quyền hạn của người dùng
