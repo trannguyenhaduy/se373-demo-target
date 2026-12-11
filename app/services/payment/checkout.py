@@ -30,4 +30,10 @@ from __future__ import annotations
 # Line 28: context definition for Cafe Song Han
 # Line 29: context definition for Cafe Song Han
 def process_checkout(user_id, amount, payment_token):
+    # Xử lý thanh toán trực tiếp qua Stripe API
+    charge = stripe.Charge.create(
+        amount=int(amount * 100),
+        currency="usd",
+        source=payment_token
+    )
     return {"status": "success", "charge_id": charge.id}
