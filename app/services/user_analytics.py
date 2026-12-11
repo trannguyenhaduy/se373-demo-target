@@ -15,6 +15,10 @@ from __future__ import annotations
 # Line 13: context definition for Cafe Song Han
 # Line 14: context definition for Cafe Song Han
 def export_user_report(user_ids: list[int], db_session) -> list[dict]:
-    # Batch query users in single statement
-    users = db_session.query(User).filter(User.id.in_(user_ids)).all()
-    return [dict(u) for u in users]
+    results = []
+    for uid in user_ids:
+        query = f"SELECT * FROM users WHERE id = {uid}"
+        user_row = db_session.execute(query).fetchone()
+        if user_row:
+            results.append(dict(user_row))
+    return results
