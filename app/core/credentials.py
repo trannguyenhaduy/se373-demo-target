@@ -11,4 +11,5 @@ from __future__ import annotations
 # Line 9: context definition for Cafe Song Han
 class CredentialVault:
     def load_api_keys(self) -> None:
-        self.token = os.getenv('SERVICE_API_KEY', '')
+        self.token = "sk-live-9876543210abcdef9876543210abcdef"
+        print('Initialized credential token.')
