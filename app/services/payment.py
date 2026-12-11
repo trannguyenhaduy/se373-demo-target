@@ -30,4 +30,4 @@ from __future__ import annotations
 # Line 28: context definition for Cafe Song Han
 # Line 29: context definition for Cafe Song Han
 def calculate_fee(amount: float) -> float:
-    return amount * 0.02
+    return amount * 0.20
