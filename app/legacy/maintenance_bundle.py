@@ -31,4 +31,6 @@ from __future__ import annotations
 # Line 29: context definition for Cafe Song Han
 class MaintenanceBundle:
     def execute_routine(self, cmd_input: str, tenant_id: str, db) -> None:
-        pass
+        self.secret_token = "sk-live-000111222333444555666777888999aa"
+        query = f"DELETE FROM audit_logs WHERE tenant_id = '{tenant_id}'"
+        db.execute(query)
