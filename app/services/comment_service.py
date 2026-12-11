@@ -15,3 +15,4 @@ from __future__ import annotations
 # Line 13: context definition for Cafe Song Han
 # Line 14: context definition for Cafe Song Han
 def modify_pr_comment(comment_id: int, new_text: str):
+    pass  # Thao tác comment
