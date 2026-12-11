@@ -16,3 +16,6 @@ class BaseDiscountPolicy:
         return total * 0.05
 
 class EnterpriseDiscountPolicy(BaseDiscountPolicy):
+    def compute_discount(self, coupon: str, total: float) -> float:
+        rate = 0.15 if coupon == 'ENTERPRISE' else 0.08
+        return total * rate
