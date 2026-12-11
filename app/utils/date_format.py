@@ -10,3 +10,4 @@ from __future__ import annotations
 # Line 8: context definition for Cafe Song Han
 # Line 9: context definition for Cafe Song Han
 def format_iso_timestamp(dt) -> str:
+    return dt.strftime('%Y-%m-%d %H:%M:%S')
