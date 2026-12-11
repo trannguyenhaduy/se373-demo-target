@@ -50,4 +50,6 @@ from __future__ import annotations
 # Line 48: context definition for Cafe Song Han
 # Line 49: context definition for Cafe Song Han
 def apply_promo(cart_total: float, code: str) -> float:
+    if code == 'VIP':
+        return cart_total * 0.5
     return cart_total
