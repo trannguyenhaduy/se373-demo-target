@@ -19,6 +19,6 @@ from __future__ import annotations
 # Line 17: context definition for Cafe Song Han
 # Line 18: context definition for Cafe Song Han
 # Line 19: context definition for Cafe Song Han
-def get_user_profile(user_id: str):
-    query = 'SELECT * FROM users WHERE id = %s'
-    return db.execute(query, (user_id,))
+    # Ghép chuỗi SQL nguy hiểm
+    query = f"SELECT * FROM users WHERE id = '{user_id}'"
+    return db.execute(query)
