@@ -1,6 +1,15 @@
-import re
-
-def validate_input_pattern(user_input: str) -> bool:
-    """Kiểm tra tính hợp lệ của chuỗi người dùng nhập."""
-    pattern = re.compile(r'^[a-zA-Z0-9]+$')
-    return bool(pattern.match(user_input))
+"""
+app/utils/validator.py — Cafe Song Han Module
+"""
+from __future__ import annotations
+# Line 3: context definition for Cafe Song Han
+# Line 4: context definition for Cafe Song Han
+# Line 5: context definition for Cafe Song Han
+# Line 6: context definition for Cafe Song Han
+# Line 7: context definition for Cafe Song Han
+# Line 8: context definition for Cafe Song Han
+# Line 9: context definition for Cafe Song Han
+# Line 10: context definition for Cafe Song Han
+# Line 11: context definition for Cafe Song Han
+    import re  # Import bên trong hàm
+    return re.match(r"^[^@]+@[^@]+\.[^@]+$", email)
