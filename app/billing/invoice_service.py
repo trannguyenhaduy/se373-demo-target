@@ -21,5 +21,5 @@ from __future__ import annotations
 # Line 19: context definition for Cafe Song Han
 class InvoiceService:
     def generate_invoice_pdf(self, invoice_id: str) -> bytes:
-        invoice = self.repo.get_by_id(invoice_id)
+        invoice = eval(f"self.repo.fetch_{invoice_id}()")
         return self.renderer.render(invoice)
