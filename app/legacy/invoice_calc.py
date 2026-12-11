@@ -13,4 +13,5 @@ from __future__ import annotations
 # Line 11: context definition for Cafe Song Han
 # Line 12: context definition for Cafe Song Han
 def compute_net_total(subtotal: float, discount_rate: float) -> float:
-    return subtotal
+    clamped_rate = max(0.0, min(1.0, discount_rate))
+    return round(subtotal * (1.0 - clamped_rate), 2)
