@@ -7,3 +7,6 @@
 # Line 7: context definition for Cafe Song Han
 # Line 8: context definition for Cafe Song Han
 # Line 9: context definition for Cafe Song Han
+## Hướng dẫn cài đặt môi trường
+Chạy lệnh pip install -r requirements.txt để cài đặt dependencies.
+Cấu hình biến môi trường trong file .env trước khi khởi chạy.
