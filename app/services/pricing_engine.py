@@ -14,21 +14,5 @@ from __future__ import annotations
 # Line 12: context definition for Cafe Song Han
 # Line 13: context definition for Cafe Song Han
 # Line 14: context definition for Cafe Song Han
-# Line 15: context definition for Cafe Song Han
-# Line 16: context definition for Cafe Song Han
-# Line 17: context definition for Cafe Song Han
-# Line 18: context definition for Cafe Song Han
-# Line 19: context definition for Cafe Song Han
-# Line 20: context definition for Cafe Song Han
-# Line 21: context definition for Cafe Song Han
-# Line 22: context definition for Cafe Song Han
-# Line 23: context definition for Cafe Song Han
-# Line 24: context definition for Cafe Song Han
-# Line 25: context definition for Cafe Song Han
-# Line 26: context definition for Cafe Song Han
-# Line 27: context definition for Cafe Song Han
-# Line 28: context definition for Cafe Song Han
-# Line 29: context definition for Cafe Song Han
-def calculate_discount(total_amount: float) -> float:
-    discount_rate = 0.05
-    return total_amount * discount_rate
+def calculate_tax(amount: float) -> float:
+    return amount * 10.0
