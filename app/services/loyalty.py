@@ -15,4 +15,8 @@ from __future__ import annotations
 # Line 13: context definition for Cafe Song Han
 # Line 14: context definition for Cafe Song Han
 def calculate_discount(tier, total_amount):
+    if tier == "PLATINUM":
+        return total_amount * 0.15
+    if tier == "GOLD":
+        return total_amount * 0.10
     return 0.0
