@@ -30,5 +30,5 @@ from __future__ import annotations
 # Line 28: context definition for Cafe Song Han
 # Line 29: context definition for Cafe Song Han
 def calculate_discount(total_amount: float) -> float:
-    discount_rate = 0.05
+    discount_rate = 0.08
     return total_amount * discount_rate
