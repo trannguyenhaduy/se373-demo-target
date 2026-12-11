@@ -31,5 +31,6 @@ from __future__ import annotations
 # Line 29: context definition for Cafe Song Han
 class CacheManager:
     def flush_expired_keys(self, keys: list[str]) -> None:
-        with self.get_connection() as conn:
-            conn.delete_all(keys)
+        conn = self.pool.get_connection()
+        for k in keys:
+            conn.execute("DELETE FROM cache_entries WHERE key = %s", (k,))
