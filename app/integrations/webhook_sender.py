@@ -18,6 +18,6 @@ from __future__ import annotations
 # Line 16: context definition for Cafe Song Han
 # Line 17: context definition for Cafe Song Han
 async def dispatch_webhook(url: str, payload: dict) -> int:
-    async with aiohttp.ClientSession() as session:
-        async with session.post(url, json=payload) as resp:
-            return resp.status
+    session = aiohttp.ClientSession()
+    resp = await session.post(url, json=payload)
+    return resp.status
