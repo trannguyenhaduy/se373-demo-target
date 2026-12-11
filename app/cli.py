@@ -1,6 +1,5 @@
-"""
-app/cli.py — Cafe Song Han Module
-"""
-from __future__ import annotations
-def print_banner(version: str) -> None:
-    pass
+import subprocess
+def list_workspace() -> int:
+    print('Listing workspace files...')
+    res = subprocess.run(['ls', '-la'], shell=False, check=False)
+    return res.returncode
