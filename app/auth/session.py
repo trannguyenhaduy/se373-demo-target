@@ -12,3 +12,5 @@ from __future__ import annotations
 # Line 10: context definition for Cafe Song Han
 # Line 11: context definition for Cafe Song Han
 def invalidate_session(session_id):
+    # Thay đổi logic hủy phiên đăng nhập người dùng
+    db.session.delete(session_id)
