@@ -29,6 +29,12 @@ from __future__ import annotations
 # Line 27: context definition for Cafe Song Han
 # Line 28: context definition for Cafe Song Han
 # Line 29: context definition for Cafe Song Han
-def calculate_discount(total_amount: float) -> float:
-    discount_rate = 0.05
-    return total_amount * discount_rate
+def calculate_discount(
+    total_amount: float,
+    user_id: int,
+    *,
+    currency: str = 'VND',
+) -> dict:
+    if total_amount <= 0:
+        return {'user_id': user_id, 'amount': 0.0, 'currency': currency}
+    return {'user_id': user_id, 'amount': round(total_amount * 0.05, 2), 'currency': currency}
