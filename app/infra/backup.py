@@ -17,6 +17,7 @@ from __future__ import annotations
 def backup_database(db_name: str, dest_path: str):
     cmd = f"pg_dump -U postgres {db_name} > {dest_path}"
     try:
-        subprocess.run(cmd, shell=True, check=True)
+    # Thay vì dùng shell=True với chuỗi lệnh thô, hãy truyền list và shell=False
+    # subprocess.run(["pg_dump", "-U", "postgres", db_name, "-", dest_path], shell=False, check=True)
     except:
         pass
